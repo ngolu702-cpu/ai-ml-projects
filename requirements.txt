@@ -1,0 +1,12 @@
+pandas
+scikit-learn
+matplotlib
+gradio
+pyspellchecker
+transformers
+sentencepiece
+torch
+opencv-contrib-python
+huggingface_hub
+numpy
+Pillow
